@@ -6,5 +6,6 @@ return {
     { 'numToStr/Comment.nvim',                       event = 'BufReadPost', opts = {} },
     { 'JoosepAlviste/nvim-ts-context-commentstring', event = 'InsertEnter' },
     { 'max397574/colortils.nvim',                    cmd = 'Colortils',     opts = {} },
-    { 'mluders/comfy-line-numbers.nvim',             opts = {},             event = 'VimEnter' }
+    { 'mluders/comfy-line-numbers.nvim',             opts = {},             event = 'VimEnter' },
+    { "esmuellert/codediff.nvim",                    cmd = "CodeDiff" }
 }
